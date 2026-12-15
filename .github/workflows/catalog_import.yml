@@ -1,0 +1,59 @@
+name: VALE catalog import
+
+# Keeps the CANDIDATE side of the pipeline alive on its own, the same
+# way link_finder.yml keeps the CHECKING side alive. Without this, new
+# organisations that appear on Wikidata or in the APIs.guru directory
+# over time only ever get pulled in if someone remembers to open
+# /run-setup by hand. Runs weekly - this list does not change fast,
+# so there is no need to run it as often as link_finder.
+
+on:
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+jobs:
+  import_candidates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install what the importers need
+        run: pip install sqlalchemy psycopg2-binary requests cryptography python-dotenv sqlalchemy-libsql==0.2.0
+
+      - name: Pull in new candidates from Wikidata and the API directory
+        run: |
+          python -c "
+          from search_engine import wikidata_import, api_directory_import
+
+          saved_wikidata = wikidata_import.run()
+          print('CATALOG IMPORT: wikidata ->', saved_wikidata, 'new rows')
+
+          saved_apis = api_directory_import.run()
+          print('CATALOG IMPORT: api directory ->', saved_apis, 'new rows')
+          "
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          SECRET_KEY: ${{ secrets.SECRET_KEY }}
+          SEARCH_DB_URL_1: ${{ secrets.SEARCH_DB_URL_1 }}
+          SEARCH_DB_URL_2: ${{ secrets.SEARCH_DB_URL_2 }}
+          SEARCH_DB_URL_3: ${{ secrets.SEARCH_DB_URL_3 }}
+          SEARCH_DB_URL_4: ${{ secrets.SEARCH_DB_URL_4 }}
+          SEARCH_DB_URL_5: ${{ secrets.SEARCH_DB_URL_5 }}
+          SEARCH_DB_URL_6: ${{ secrets.SEARCH_DB_URL_6 }}
+          SEARCH_DB_URL_7: ${{ secrets.SEARCH_DB_URL_7 }}
+          SEARCH_DB_URL_8: ${{ secrets.SEARCH_DB_URL_8 }}
+          SEARCH_DB_URL_9: ${{ secrets.SEARCH_DB_URL_9 }}
+          TURSO_AUTH_TOKEN: ${{ secrets.TURSO_AUTH_TOKEN }}
+          SEARCH_DB_TOKEN_1: ${{ secrets.SEARCH_DB_TOKEN_1 }}
+          SEARCH_DB_TOKEN_2: ${{ secrets.SEARCH_DB_TOKEN_2 }}
+          SEARCH_DB_TOKEN_3: ${{ secrets.SEARCH_DB_TOKEN_3 }}
+          SEARCH_DB_TOKEN_4: ${{ secrets.SEARCH_DB_TOKEN_4 }}
+          SEARCH_DB_TOKEN_5: ${{ secrets.SEARCH_DB_TOKEN_5 }}
