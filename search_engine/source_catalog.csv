@@ -1,0 +1,272 @@
+id,name,kind,url,params,parser,tags,note,enabled,verified
+gdelt-doc-search,GDELT news,api,https://api.gdeltproject.org/api/v2/doc/doc?query={query}&mode=artlist&maxrecords=20&format=json,query,gdelt_doc,news;world;mood;crisis,Live world news search across many countries,true,true
+wikipedia-search,Wikipedia,api,https://en.wikipedia.org/w/api.php?action=query&list=search&format=json&srsearch={query},query,wikipedia_search,general;history;knowledge,General encyclopedia search,true,true
+wikidata-search,Wikidata,api,https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=en&search={query},query,wikidata_search,general;knowledge,Structured facts search,true,true
+hn-algolia,Hacker News,api,https://hn.algolia.com/api/v1/search?query={query},query,hn_algolia,tech;startups;mood,Tech community discussion search,true,true
+federal-register,US Federal Register,api,https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D={query},query,federal_register,government;regulation;us,US government rules and notices search,true,true
+openalex-works,OpenAlex research,api,https://api.openalex.org/works?search={query},query,openalex,research;knowledge,Academic research paper search,true,true
+crossref-works,Crossref research,api,https://api.crossref.org/works?query={query},query,crossref,research;knowledge,Academic research paper search by DOI,true,true
+openlibrary-search,Open Library,api,https://openlibrary.org/search.json?q={query},query,openlibrary,books;knowledge,Book search,true,true
+gutendex-books,Project Gutenberg,api,https://gutendex.com/books/?search={query},query,gutendex,books;history,Free public-domain book search,true,true
+feed-hn-frontpage,Hacker News front page,rss,https://hnrss.org/frontpage,,atom_entries,tech;mood,Hacker News front page - newest tech stories,true,true
+feed-hn-top100,Hacker News big stories,rss,https://hnrss.org/newest?points=100,,atom_entries,tech;mood,Hacker News posts with 100+ points only,true,true
+feed-fed-press,Federal Reserve press releases,rss,https://www.federalreserve.gov/feeds/press_all.xml,,atom_entries,central_bank;us;finance,US Federal Reserve press releases,true,true
+feed-sec-press,SEC press releases,rss,https://www.sec.gov/news/pressreleases.rss,,atom_entries,regulation;us;finance,US SEC press releases,true,true
+feed-imf-news,IMF news,rss,https://www.imf.org/en/News/rss?language=eng,,atom_entries,economy;world;finance,IMF world economy news,true,false
+feed-ecb-press,European Central Bank press,rss,https://www.ecb.europa.eu/rss/press.xml,,atom_entries,central_bank;world;finance,ECB press releases and speeches,true,true
+feed-boe-news,Bank of England news,rss,https://www.bankofengland.co.uk/rss/news,,atom_entries,central_bank;us;finance,Bank of England latest news,true,true
+feed-boe-publications,Bank of England publications,rss,https://www.bankofengland.co.uk/rss/publications,,atom_entries,central_bank;finance,Bank of England reports and publications,true,false
+feed-boe-speeches,Bank of England speeches,rss,https://www.bankofengland.co.uk/rss/speeches,,atom_entries,central_bank;finance,Bank of England speeches,true,false
+feed-boe-statistics,Bank of England statistics,rss,https://www.bankofengland.co.uk/rss/statistics,,atom_entries,central_bank;finance,Bank of England statistics releases,true,false
+feed-sebi-india,SEBI India,rss,https://www.sebi.gov.in/sebirss.xml,,atom_entries,regulation;india;finance,Indian securities regulator press releases,true,true
+feed-bse-notices,BSE India notices,rss,https://www.bseindia.com/data/xml/notices.xml,,atom_entries,india;finance,Bombay Stock Exchange notices,true,true
+feed-bse-sensex,BSE Sensex feed,rss,https://www.bseindia.com/data/xml/sensexrss.xml,,atom_entries,india;finance,Bombay Stock Exchange Sensex updates,true,true
+feed-rbi-press,RBI press releases,rss,https://www.rbi.org.in/pressreleases_rss.xml,,atom_entries,central_bank;india;finance,Reserve Bank of India press releases,true,false
+feed-rbi-notifications,RBI notifications,rss,https://www.rbi.org.in/notifications_rss.xml,,atom_entries,central_bank;india;regulation,Reserve Bank of India notifications,true,false
+feed-marketwatch,MarketWatch top stories,rss,https://feeds.content.dowjones.io/public/rss/mw_topstories,,atom_entries,finance;news;us,MarketWatch top market stories,true,true
+feed-cnbc,CNBC markets,rss,https://www.cnbc.com/id/100003114/device/rss/rss.html,,atom_entries,finance;news;us,CNBC markets news,true,true
+feed-bloomberg-markets,Bloomberg markets,rss,https://feeds.bloomberg.com/markets/news.rss,,atom_entries,finance;news;world,Bloomberg markets news,true,true
+feed-ft-markets,Financial Times markets,rss,https://www.ft.com/markets?format=rss,,atom_entries,finance;news;world,Financial Times markets section,true,true
+feed-ft-lex,Financial Times Lex column,rss,https://www.ft.com/lex?format=rss,,atom_entries,finance;research,FT's short daily market commentary,true,true
+feed-nyt-business,New York Times business,rss,https://rss.nytimes.com/services/xml/rss/nyt/Business.xml,,atom_entries,finance;news;us,New York Times business section,true,true
+feed-guardian-business,Guardian business,rss,https://www.theguardian.com/business/rss,,atom_entries,finance;news;world,The Guardian business section,true,true
+feed-investing-com,Investing.com news,rss,https://www.investing.com/rss/news.rss,,atom_entries,finance;news;world,Investing.com all news,true,true
+feed-wsj-markets,WSJ markets,rss,https://feeds.a.dj.com/rss/RSSMarketsMain.xml,,atom_entries,finance;news;us,Wall Street Journal markets top stories,true,true
+feed-fortune,Fortune business news,rss,https://fortune.com/feed,,atom_entries,finance;news;business,Fortune business and finance news,true,true
+feed-businesswire,Business Wire press releases,rss,https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeGVtQXw==,,atom_entries,finance;companies,Official corporate press releases - earnings and M&A,true,true
+feed-coindesk,CoinDesk crypto news,rss,https://www.coindesk.com/arc/outboundfeeds/rss/,,atom_entries,crypto;news;mood,Cryptocurrency and blockchain news,true,true
+feed-cointelegraph,CoinTelegraph crypto news,rss,https://cointelegraph.com/rss,,atom_entries,crypto;news;mood,Cryptocurrency news and analysis,true,true
+feed-techcrunch,TechCrunch,rss,https://techcrunch.com/feed/,,atom_entries,tech;startups;news,Startup and tech industry news,true,true
+feed-oilprice,OilPrice energy news,rss,https://oilprice.com/rss/main,,atom_entries,energy;commodities;news,Crude oil and gas news,true,true
+feed-calculatedrisk,Calculated Risk,rss,https://calculatedrisk.substack.com/feed,,atom_entries,economy;us;finance,Housing and macro data analysis,true,true
+feed-scmp-china,South China Morning Post business,rss,https://www.scmp.com/rss/91/feed,,atom_entries,china;asia;news,China business and trade news,true,true
+feed-nikkei-asia,Nikkei Asia,rss,https://asia.nikkei.com/rss/feed/nar,,atom_entries,asia;finance;news,Japanese and Asian business news,true,true
+feed-venturebeat,VentureBeat,rss,https://venturebeat.com/feed/,,atom_entries,tech;companies,AI funding and enterprise tech news,true,true
+feed-ycombinator,Y Combinator blog,rss,https://blog.ycombinator.com/feed/,,atom_entries,tech;startups,Startup ecosystem announcements,true,true
+feed-economist-economics,The Economist economics,rss,https://www.economist.com/sections/economics/rss.xml,,atom_entries,economy;world;finance,Global economics and market analysis,true,true
+feed-financialpost,Financial Post Canada,rss,https://financialpost.com/feed,,atom_entries,finance;news;americas,Canadian market and business news,true,true
+feed-ritholtz,The Big Picture,rss,https://ritholtz.com/feed/,,atom_entries,finance;research,Macro finance analysis and commentary,true,true
+feed-cfpb,CFPB newsroom,rss,https://www.consumerfinance.gov/about-us/newsroom/feed/,,atom_entries,government;us;regulation,US consumer finance regulator newsroom,true,true
+feed-bea,US Bureau of Economic Analysis,rss,https://apps.bea.gov/rss/rss.xml,,atom_entries,economy;us;government,US GDP and economic data releases,true,true
+feed-bls,US Bureau of Labor Statistics,rss,https://www.bls.gov/feed/bls_latest.rss,,atom_entries,economy;us;government,US jobs and labor data,true,true
+feed-bbc-business,BBC business,rss,http://feeds.bbci.co.uk/news/business/rss.xml,,atom_entries,finance;news;world,BBC business news,true,false
+feed-yahoo-finance,Yahoo Finance news,rss,https://finance.yahoo.com/news/rssindex,,atom_entries,finance;news;us,Yahoo Finance headlines,true,false
+feed-npr-economy,NPR economy,rss,https://feeds.npr.org/1017/rss.xml,,atom_entries,economy;us;news,NPR economy section,true,false
+feed-un-news,UN News,rss,https://news.un.org/feed/subscribe/en/news/all/rss.xml,,atom_entries,world;government;news,United Nations news,true,false
+feed-zerohedge,ZeroHedge markets,rss,https://feeds.feedburner.com/zerohedge/feed,,atom_entries,finance;mood;news,Contrarian markets commentary and news,true,false
+feed-boj,Bank of Japan,rss,https://www.boj.or.jp/en/rss/whatsnew.xml,,atom_entries,central_bank;asia;finance,Bank of Japan announcements,true,true
+feed-rba-research,RBA research papers,rss,https://www.rba.gov.au/rss/rss-cb-rdp.xml,,atom_entries,central_bank;finance,Reserve Bank of Australia research papers,true,true
+feed-rba-foi,RBA disclosure log,rss,https://www.rba.gov.au/rss/rss-cb-foi.xml,,atom_entries,central_bank;regulation,Reserve Bank of Australia disclosure log,true,true
+feed-noaa-weather,NOAA weather,rss,https://www.weather.gov/rss.xml,,atom_entries,weather;commodities;crisis,US national weather alerts,true,true
+feed-spc-severe,Storm Prediction Center,rss,http://www.spc.noaa.gov/products/spcrss.xml,,atom_entries,weather;crisis;commodities,US severe weather and fire outlooks,true,true
+feed-et-main,Economic Times,rss,https://economictimes.indiatimes.com/rssfeedsdefault.cms,,atom_entries,india;finance;news,India business and markets news,true,true
+feed-et-economy,Economic Times economy,rss,https://economictimes.indiatimes.com/rssfeeds/1373380680.cms,,atom_entries,india;economy;government,India economic indicators and policy,true,true
+feed-techmeme,Techmeme,rss,https://www.techmeme.com/feed.xml,,atom_entries,tech;news,Tech industry news aggregator,true,false
+feed-weforum,World Economic Forum,rss,https://www.weforum.org/agenda/feed/,,atom_entries,world;economy;government,Global economic and policy analysis,true,false
+feed-aljazeera,Al Jazeera,rss,https://www.aljazeera.com/xml/rss/all.xml,,atom_entries,world;news;government,Global news including economy and conflict,true,false
+feed-dw-business,Deutsche Welle business,rss,https://rss.dw.com/xml/rss-en-bus,,atom_entries,europe;finance;news,German and European business news,true,false
+feed-chinadaily-biz,China Daily business,rss,http://www.chinadaily.com.cn/rss/bizchina_rss.xml,,atom_entries,china;asia;finance,China business and economy news,true,false
+feed-coindesk-policy,CoinDesk policy,rss,https://www.coindesk.com/arc/outboundfeeds/rss/category/policy/,,atom_entries,crypto;government;regulation,Crypto regulation and policy news,true,false
+feed-investing-commodities,Investing.com commodities,rss,https://www.investing.com/rss/commodities.rss,,atom_entries,commodities;finance;news,Oil and gold price news,true,false
+feed-investing-forex,Investing.com forex,rss,https://www.investing.com/rss/news_1.rss,,atom_entries,finance;news;world,Currency and forex market news,true,false
+feed-ap-business,AP business news,rss,https://feedx.net/rss/ap.xml,,atom_entries,finance;news;us,Associated Press business wire,true,false
+feed-hindu-businessline,Hindu BusinessLine,rss,https://www.thehindubusinessline.com/feeder/default.rss,,atom_entries,india;finance;news,Indian business and markets news,true,false
+feed-african-business,African Business magazine,rss,https://african.business/feed,,atom_entries,africa;finance;news,Pan-African business and market intelligence,true,false
+feed-allafrica-business,allAfrica business and economy,rss,https://allafrica.com/tools/headlines/rdf/business/headlines.rdf,,atom_entries,africa;finance;news,Pan-African business economy and finance headlines,true,false
+feed-bizcommunity-eastafrica,Bizcommunity East Africa business,rss,https://www.bizcommunity.com/rss/414/1.html,,atom_entries,africa;east-africa;finance;news,Daily business news across East Africa,true,false
+feed-bizcommunity-centralafrica,Bizcommunity Central Africa business,rss,https://www.bizcommunity.com/rss/415/1.html,,atom_entries,africa;central-africa;finance;news,Daily business news across Central Africa,true,false
+feed-bizcommunity-northafrica,Bizcommunity North Africa business,rss,https://www.bizcommunity.com/rss/411/1.html,,atom_entries,africa;north-africa;finance;news,Daily business news across North Africa,true,false
+feed-mercopress-economy,MercoPress economy,rss,https://en.mercopress.com/rss/economy,,atom_entries,south-america;argentina;brazil;finance;news,South American and South Atlantic economy news,true,false
+feed-rnz-pacific,RNZ Pacific headlines,rss,https://www.rnz.co.nz/rss/pacific.xml,,atom_entries,oceania;pacific;news,Pacific Islands news including trade and business,true,false
+feed-brecorder-mena,Business Recorder MENA,rss,https://www.brecorder.com/feeds/world/mena,,atom_entries,middle-east;gulf;finance;news,Gulf and Middle East business and markets news,true,false
+feed-inbusiness-kz,Inbusiness.kz finance and investments,rss,https://inbusiness.kz/ru/rss/finance-and-investments,,atom_entries,central-asia;kazakhstan;finance;news,Kazakhstan finance and investment news,true,false
+feed-centralasianlight-economy,Central Asian Light economy,rss,https://www.centralasianlight.org/rss/economics,,atom_entries,central-asia;economy;news,Central Asia regional economy news,true,false
+feed-boc-press,Bank of Canada press,rss,https://www.bankofcanada.ca/content_type/press/feed/,,atom_entries,central_bank;canada;finance,"Bank of Canada press, announcements and speeches",true,false
+feed-snb-news,Swiss National Bank news,rss,https://www.snb.ch/public/rss/en/news,,atom_entries,central_bank;switzerland;finance,Swiss National Bank news and announcements,true,false
+feed-rbnz-news,Reserve Bank of New Zealand news,rss,https://www.rbnz.govt.nz/feeds/news,,atom_entries,central_bank;newzealand;finance,Reserve Bank of New Zealand news releases,true,false
+feed-sarb-news,South African Reserve Bank news,rss,https://www.resbank.co.za/bin/sarb/solr/publications/rss,,atom_entries,central_bank;southafrica;finance,South African Reserve Bank news and publications,true,false
+feed-nse-announcements,NSE India announcements,rss,https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml,,atom_entries,india;finance;companies,NSE corporate announcements,true,false
+feed-nse-annual-reports,NSE India annual reports,rss,https://nsearchives.nseindia.com/content/RSS/Annual_Reports.xml,,atom_entries,india;finance;companies,NSE listed company annual reports,true,false
+feed-nse-board-meetings,NSE India board meetings,rss,https://nsearchives.nseindia.com/content/RSS/Board_Meetings.xml,,atom_entries,india;finance;companies,NSE listed company board meeting notices,true,false
+feed-nse-brsr,NSE India sustainability reports,rss,https://nsearchives.nseindia.com/content/RSS/brsr.xml,,atom_entries,india;finance;companies,NSE business responsibility and sustainability reports,true,false
+feed-nse-corporate-actions,NSE India corporate actions,rss,https://nsearchives.nseindia.com/content/RSS/Corporate_action.xml,,atom_entries,india;finance;companies,"NSE dividends, splits and other corporate actions",true,false
+feed-nse-corporate-governance,NSE India corporate governance,rss,https://nsearchives.nseindia.com/content/RSS/Corporate_Governance.xml,,atom_entries,india;finance;regulation,NSE listed company corporate governance filings,true,false
+feed-nse-buyback,NSE India buyback and redemption,rss,https://nsearchives.nseindia.com/content/RSS/Daily_Buyback.xml,,atom_entries,india;finance;companies,NSE daily buy-back and redemption filings,true,false
+feed-nse-financial-results,NSE India financial results,rss,https://nsearchives.nseindia.com/content/RSS/Financial_Results.xml,,atom_entries,india;finance;companies,NSE listed company quarterly and annual results,true,false
+feed-nse-integrated-filing,NSE India integrated financial filing,rss,https://nsearchives.nseindia.com/content/RSS/Integrated_Filing_Financials.xml,,atom_entries,india;finance;companies,NSE integrated financial filings,true,false
+feed-nse-insider-trading,NSE India insider trading,rss,https://nsearchives.nseindia.com/content/RSS/InsiderTrading.xml,,atom_entries,india;finance;regulation,NSE insider trading disclosures,true,false
+feed-nse-investor-complaints,NSE India investor complaints,rss,https://nsearchives.nseindia.com/content/RSS/Investor_Complaints.xml,,atom_entries,india;finance;regulation,NSE investor complaint statistics,true,false
+feed-nse-offer-documents,NSE India offer documents,rss,https://nsearchives.nseindia.com/content/RSS/Offer_Documents.xml,,atom_entries,india;finance;companies,NSE issuer offer and issue summary documents,true,false
+feed-nse-related-party,NSE India related party transactions,rss,https://nsearchives.nseindia.com/content/RSS/Related_Party_Trans.xml,,atom_entries,india;finance;companies,NSE related party transaction disclosures,true,false
+feed-nse-reg29,NSE India SAST regulation 29,rss,https://nsearchives.nseindia.com/content/RSS/Sast_Regulation29.xml,,atom_entries,india;finance;regulation,NSE substantial acquisition disclosure - regulation 29,true,false
+feed-nse-reg31,NSE India SAST regulation 31,rss,https://nsearchives.nseindia.com/content/RSS/Sast_Regulation31.xml,,atom_entries,india;finance;regulation,NSE substantial acquisition disclosure - regulation 31,true,false
+feed-nse-encumbrance,NSE India reason for encumbrance,rss,https://nsearchives.nseindia.com/content/RSS/Sast_ReasonForEncumbrance.xml,,atom_entries,india;finance;regulation,NSE share encumbrance disclosures,true,false
+feed-nse-secretarial,NSE India secretarial compliance,rss,https://nsearchives.nseindia.com/content/RSS/Secretarial_Compliance.xml,,atom_entries,india;finance;regulation,NSE secretarial compliance reports,true,false
+feed-nse-share-transfers,NSE India share transfers,rss,https://nsearchives.nseindia.com/content/RSS/Share_Transfers.xml,,atom_entries,india;finance;companies,NSE share transfer disclosures,true,false
+feed-nse-shareholding,NSE India shareholding pattern,rss,https://nsearchives.nseindia.com/content/RSS/Shareholding_Pattern.xml,,atom_entries,india;finance;companies,NSE listed company shareholding patterns,true,false
+feed-nse-deviation,NSE India deviation statement,rss,https://nsearchives.nseindia.com/content/RSS/Statement_Of_Deviation.xml,,atom_entries,india;finance;companies,NSE statement of fund-use deviation,true,false
+feed-nse-unitholding,NSE India unitholding patterns,rss,https://nsearchives.nseindia.com/content/RSS/Unitholding_Patterns.xml,,atom_entries,india;finance;companies,NSE REIT and InvIT unitholding patterns,true,false
+feed-nse-voting,NSE India voting results,rss,https://nsearchives.nseindia.com/content/RSS/Voting_Results.xml,,atom_entries,india;finance;companies,NSE shareholder voting results,true,false
+feed-nse-circulars,NSE India circulars,rss,https://nsearchives.nseindia.com/content/RSS/Circulars.xml,,atom_entries,india;finance;regulation,NSE exchange circulars to members and companies,true,false
+feed-bis-press,BIS press releases,rss,https://www.bis.org/doclist/all_pressrels.rss,,atom_entries,central_bank;world;finance,Bank for International Settlements press releases,true,true
+feed-bis-speeches,BIS central bank speeches,rss,https://www.bis.org/doclist/cbspeeches.rss?paging_length=15,,atom_entries,central_bank;world;finance,Collected speeches by central bank officials worldwide,true,false
+feed-ft-central-banks,Financial Times central banks,rss,https://www.ft.com/central-banks?format=rss,,atom_entries,central_bank;finance;news,Financial Times central bank coverage,true,false
+feed-bse-announcements,BSE India corporate announcements,rss,https://beta.bseindia.com/data/xml/announcements.xml,,atom_entries,india;finance;companies,BSE latest corporate announcements,true,false
+feed-bse-financial-results,BSE India financial results,rss,https://www.bseindia.com/Data/XML/FinancialResultsFeed.aspx,,atom_entries,india;finance;companies,BSE listed company financial results,true,false
+feed-bse-board-meetings,BSE India board meetings,rss,https://beta.bseindia.com/Data/XML/BoardMeetingsFeed.xml,,atom_entries,india;finance;companies,BSE board meeting notices,true,false
+feed-bse-annual-reports,BSE India annual reports,rss,https://www.bseindia.com/Data/XML/AnnualReportFeed.aspx,,atom_entries,india;finance;companies,BSE listed company annual reports,true,false
+feed-bse-insider-trading,BSE India insider trading,rss,https://www.bseindia.com/Data/XML/InsiderTradingFeed.aspx,,atom_entries,india;finance;regulation,BSE insider trading disclosures,true,false
+feed-bse-corporate-actions,BSE India corporate actions,rss,https://www.bseindia.com/data/XML/CorpActionFeed.aspx,,atom_entries,india;finance;companies,"BSE dividends, splits and other corporate actions",true,false
+feed-bse-shareholding,BSE India shareholding patterns,rss,https://www.bseindia.com/Data/XML/ShareholdingPattern_Feed.aspx,,atom_entries,india;finance;companies,BSE listed company shareholding patterns,true,false
+feed-bse-voting,BSE India voting results,rss,https://beta.bseindia.com/data/XML/VotingResultFeed.xml,,atom_entries,india;finance;companies,BSE shareholder voting results,true,false
+feed-hkex-news,HKEX news releases,rss,https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases?sc_lang=en,,atom_entries,hong_kong;finance;companies,HKEX corporate news releases,true,false
+feed-hkex-regulatory,HKEX regulatory announcements,rss,https://www.hkex.com.hk/Services/RSS-Feeds/regulatory-announcements?sc_lang=en,,atom_entries,hong_kong;finance;regulation,HKEX regulatory announcements,true,false
+feed-hkex-market-comms,HKEX market communications,rss,https://www.hkex.com.hk/Services/RSS-Feeds/market-communications?sc_lang=en,,atom_entries,hong_kong;finance;news,HKEX market communications,true,false
+feed-hkex-listing-rules,HKEX listing rules updates,rss,https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Rules-and-Guidance-on-Listing-Matters?sc_lang=en,,atom_entries,hong_kong;finance;regulation,HKEX updates to listing rules and guidance,true,false
+feed-hkex-sehk-trading-rules,HKEX SEHK trading rules updates,rss,https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Trading-Rules-of-SEHK?sc_lang=en,,atom_entries,hong_kong;finance;regulation,HKEX Stock Exchange of Hong Kong trading rule updates,true,false
+feed-hkex-hkfe-trading-rules,HKEX HKFE trading rules updates,rss,https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Trading-Rules-of-HKFE?sc_lang=en,,atom_entries,hong_kong;finance;regulation,HKEX Futures Exchange trading rule updates,true,false
+feed-hkex-hkscc-rules,HKEX HKSCC rules updates,rss,https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-HKSCC?sc_lang=en,,atom_entries,hong_kong;finance;regulation,HKEX Securities Clearing Company rule updates,true,false
+feed-hkex-hkcc-rules,HKEX HKCC rules updates,rss,https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-HKCC?sc_lang=en,,atom_entries,hong_kong;finance;regulation,HKEX Futures Clearing Corporation rule updates,true,false
+feed-hkex-seoch-rules,HKEX SEOCH rules updates,rss,https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-SEOCH?sc_lang=en,,atom_entries,hong_kong;finance;regulation,HKEX Options Clearing House rule updates,true,false
+feed-hkex-otcclear-rules,HKEX OTC Clear rules updates,rss,https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-OTC-Clear?sc_lang=en,,atom_entries,hong_kong;finance;regulation,HKEX OTC Clear rule updates,true,false
+feed-hkex-sehk-circulars,HKEX SEHK participant circulars,rss,https://www.hkex.com.hk/Services/RSS-Feeds/The-Stock-Exchange-of-Hong-Kong-Limited?sc_lang=en,,atom_entries,hong_kong;finance;regulation,HKEX Stock Exchange participant circulars,true,false
+feed-hkex-hkfe-circulars,HKEX HKFE participant circulars,rss,https://www.hkex.com.hk/Services/RSS-Feeds/Hong-Kong-Futures-Exchange-Limited?sc_lang=en,,atom_entries,hong_kong;finance;regulation,HKEX Futures Exchange participant circulars,true,false
+feed-hkex-hkscc-circulars,HKEX HKSCC participant circulars,rss,https://www.hkex.com.hk/Services/RSS-Feeds/Hong-Kong-Securities-Clearing-Company-Limited?sc_lang=en,,atom_entries,hong_kong;finance;regulation,HKEX Securities Clearing participant circulars,true,false
+feed-hkex-hkcc-circulars,HKEX HKCC participant circulars,rss,https://www.hkex.com.hk/Services/RSS-Feeds/HKFE-Clearing-Corporation-Limited?sc_lang=en,,atom_entries,hong_kong;finance;regulation,HKEX Futures Clearing participant circulars,true,false
+feed-hkex-seoch-circulars,HKEX SEOCH participant circulars,rss,https://www.hkex.com.hk/Services/RSS-Feeds/The-SEHK-Options-Clearing-House-Limited?sc_lang=en,,atom_entries,hong_kong;finance;regulation,HKEX Options Clearing participant circulars,true,false
+feed-hkex-otcclear-circulars,HKEX OTC Clear member circulars,rss,https://www.hkex.com.hk/Services/RSS-Feeds/OTC-Clearing-Hong-Kong-Limited?sc_lang=en,,atom_entries,hong_kong;finance;regulation,HKEX OTC Clear member circulars,true,false
+feed-hkex-posttrade,HKEX post-trade programme updates,rss,https://www.hkex.com.hk/Services/RSS-Feeds/NextGen-Post-Trade-Programme?sc_lang=en,,atom_entries,hong_kong;finance;companies,HKEX NextGen post-trade programme updates,true,false
+feed-hkex-research,HKEX research materials,rss,https://www.hkex.com.hk/Services/RSS-Feeds/Research-Materials?sc_lang=en,,atom_entries,hong_kong;finance;research,HKEX research materials and surveys,true,false
+feed-bis-statistics,BIS statistical releases,rss,https://www.bis.org/doclist/all_statistics.rss,,atom_entries,central_bank;world;finance,Bank for International Settlements statistical releases,true,false
+feed-bis-research,BIS research papers,rss,https://www.bis.org/doclist/bis_fsi_publs.rss,,atom_entries,central_bank;world;research,Bank for International Settlements research papers,true,false
+feed-bis-all,BIS entire website feed,rss,https://www.bis.org/doclist/rss_all_categories.rss,,atom_entries,central_bank;world;finance,All Bank for International Settlements website updates,true,false
+feed-bis-reshub,BIS central bank research hub,rss,https://www.bis.org/doclist/reshub_papers.rss,,atom_entries,central_bank;world;research,New research publications linked from central bank websites,true,false
+feed-sec-speeches,SEC speeches,rss,https://www.sec.gov/rss/news/speech.xml,,atom_entries,regulation;us;finance,SEC commissioner and staff speeches,true,false
+feed-sec-litigation,SEC litigation releases,rss,https://www.sec.gov/rss/litigation/litreleases.xml,,atom_entries,regulation;us;finance,SEC litigation releases,true,false
+feed-sec-admin-proceedings,SEC administrative proceedings,rss,https://www.sec.gov/rss/litigation/admin.xml,,atom_entries,regulation;us;finance,SEC administrative enforcement proceedings,true,false
+feed-sec-trading-suspensions,SEC trading suspensions,rss,https://www.sec.gov/rss/litigation/suspensions.xml,,atom_entries,regulation;us;finance,SEC trading suspension orders,true,false
+feed-sec-proposed-rules,SEC proposed rules,rss,https://www.sec.gov/rss/rules/proposed.xml,,atom_entries,regulation;us;finance,SEC proposed rulemaking,true,false
+feed-sec-corpfin,SEC Corporation Finance updates,rss,https://www.sec.gov/rss/divisions/corpfin/cfnew.xml,,atom_entries,regulation;us;companies,SEC Division of Corporation Finance updates,true,false
+feed-sec-investment-mgmt,SEC Investment Management news,rss,https://www.sec.gov/rss/divisions/investment/imnews.xml,,atom_entries,regulation;us;finance,SEC Division of Investment Management news,true,false
+feed-sec-investor-alerts,SEC investor alerts and bulletins,rss,https://www.sec.gov/rss/investor/alertsandbulletins.xml,,atom_entries,regulation;us;finance,SEC investor alerts and bulletins,true,false
+feed-sec-testimony,SEC congressional testimony,rss,https://www.sec.gov/news/testimony.rss,,atom_entries,regulation;us;finance;government,SEC testimony before Congress,true,false
+feed-sec-statements,SEC public statements,rss,https://www.sec.gov/news/statements.rss,,atom_entries,regulation;us;finance,SEC public statements,true,false
+feed-sec-xbrl-all,SEC all XBRL filings,rss,https://www.sec.gov/Archives/edgar/xbrlrss.all.xml,,atom_entries,regulation;us;companies;finance,Every XBRL-tagged financial filing submitted to the SEC,true,false
+feed-sec-xbrl-riskreturn,SEC mutual fund risk return filings,rss,https://www.sec.gov/Archives/edgar/xbrl-rr.rss.xml,,atom_entries,regulation;us;finance,SEC mutual fund risk/return summary filings,true,false
+feed-uk-treasury,UK HM Treasury updates,rss,https://www.gov.uk/government/organisations/hm-treasury.atom,,atom_entries,uk;finance;government,UK HM Treasury announcements and publications,true,false
+feed-uk-hmrc,UK HMRC updates,rss,https://www.gov.uk/government/organisations/hm-revenue-customs.atom,,atom_entries,uk;finance;government,UK tax authority announcements and publications,true,false
+feed-uk-home-office,UK Home Office updates,rss,https://www.gov.uk/government/organisations/home-office.atom,,atom_entries,uk;government,UK Home Office announcements and publications,true,false
+feed-uk-moj,UK Ministry of Justice updates,rss,https://www.gov.uk/government/organisations/ministry-of-justice.atom,,atom_entries,uk;government;regulation,UK Ministry of Justice announcements and publications,true,false
+feed-uk-mod,UK Ministry of Defence updates,rss,https://www.gov.uk/government/organisations/ministry-of-defence.atom,,atom_entries,uk;government,UK Ministry of Defence announcements and publications,true,false
+feed-uk-education,UK Department for Education updates,rss,https://www.gov.uk/government/organisations/department-for-education.atom,,atom_entries,uk;government,UK Department for Education announcements and publications,true,true
+feed-uk-transport,UK Department for Transport updates,rss,https://www.gov.uk/government/organisations/department-for-transport.atom,,atom_entries,uk;government,UK Department for Transport announcements and publications,true,false
+feed-uk-dwp,UK Department for Work and Pensions updates,rss,https://www.gov.uk/government/organisations/department-for-work-pensions.atom,,atom_entries,uk;government;economy,UK Department for Work and Pensions announcements and publications,true,false
+feed-uk-dhsc,UK Department of Health and Social Care updates,rss,https://www.gov.uk/government/organisations/department-of-health-and-social-care.atom,,atom_entries,uk;government,UK Department of Health and Social Care announcements and publications,true,false
+feed-uk-fcdo,UK Foreign Commonwealth Development Office updates,rss,https://www.gov.uk/government/organisations/foreign-commonwealth-development-office.atom,,atom_entries,uk;government;world,"UK Foreign, Commonwealth and Development Office announcements",true,false
+feed-uk-dbt,UK Department for Business and Trade updates,rss,https://www.gov.uk/government/organisations/department-for-business-and-trade.atom,,atom_entries,uk;finance;government;companies,UK Department for Business and Trade announcements and publications,true,false
+feed-uk-ons,UK Office for National Statistics updates,rss,https://www.gov.uk/government/organisations/office-for-national-statistics.atom,,atom_entries,uk;economy;government,UK official economic and population statistics releases,true,false
+feed-uk-cma,UK Competition and Markets Authority updates,rss,https://www.gov.uk/government/organisations/competition-and-markets-authority.atom,,atom_entries,uk;regulation;companies,UK competition and consumer regulator announcements,true,false
+feed-uk-gad,UK Government Actuarys Department updates,rss,https://www.gov.uk/government/organisations/government-actuarys-department.atom,,atom_entries,uk;finance;government,UK Government Actuarys Department publications,true,false
+feed-uk-gld,UK Government Legal Department updates,rss,https://www.gov.uk/government/organisations/government-legal-department.atom,,atom_entries,uk;government;regulation,UK Government Legal Department announcements,true,false
+feed-uk-forestry,UK Forestry Commission updates,rss,https://www.gov.uk/government/organisations/forestry-commission.atom,,atom_entries,uk;government;commodities,UK Forestry Commission announcements and publications,true,false
+feed-uk-ofsted,UK Ofsted updates,rss,https://www.gov.uk/government/organisations/ofsted.atom,,atom_entries,uk;government,UK education and childcare inspectorate announcements,true,false
+feed-uk-dcms,UK Department for Digital Culture Media and Sport updates,rss,https://www.gov.uk/government/organisations/department-for-digital-culture-media-sport.atom,,atom_entries,uk;government;companies,UK DCMS announcements and publications,true,true
+feed-uk-scottish-gov,Scottish Government updates,rss,https://www.gov.uk/government/organisations/the-scottish-government.atom,,atom_entries,uk;scotland;government,Scottish Government announcements and publications,true,false
+feed-uk-welsh-gov,Welsh Government updates,rss,https://www.gov.uk/government/organisations/welsh-government.atom,,atom_entries,uk;wales;government,Welsh Government announcements and publications,true,false
+feed-pib-india,Press Information Bureau India,rss,https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1,,atom_entries,india;government;news,"Indian central government press releases, all ministries",true,true
+feed-fed-press-bcreg,Fed banking and consumer regulatory policy,rss,https://www.federalreserve.gov/feeds/press_bcreg.xml,,atom_entries,central_bank;us;regulation,Federal Reserve banking and consumer regulatory policy releases,true,false
+feed-fed-press-enforcement,Fed enforcement actions,rss,https://www.federalreserve.gov/feeds/press_enforcement.xml,,atom_entries,central_bank;us;regulation,Federal Reserve enforcement action releases,true,false
+feed-fed-press-monetary,Fed monetary policy press,rss,https://www.federalreserve.gov/feeds/press_monetary.xml,,atom_entries,central_bank;us;finance,Federal Reserve monetary policy press releases,true,false
+feed-fed-press-orders,Fed orders on banking applications,rss,https://www.federalreserve.gov/feeds/press_orders.xml,,atom_entries,central_bank;us;regulation,Federal Reserve orders on banking applications,true,false
+feed-fed-press-other,Fed other announcements,rss,https://www.federalreserve.gov/feeds/press_other.xml,,atom_entries,central_bank;us;finance,Federal Reserve other announcements,true,true
+feed-fed-speeches,Fed all speeches,rss,https://www.federalreserve.gov/feeds/speeches.xml,,atom_entries,central_bank;us;finance,All Federal Reserve Board speeches,true,false
+feed-fed-testimony,Fed all testimony,rss,https://www.federalreserve.gov/feeds/testimony.xml,,atom_entries,central_bank;us;government,All Federal Reserve Board congressional testimony,true,false
+feed-fed-speeches-testimony,Fed all speeches and testimony,rss,https://www.federalreserve.gov/feeds/speeches_and_testimony.xml,,atom_entries,central_bank;us;finance,Combined Federal Reserve speeches and testimony feed,true,false
+feed-fed-warsh,Fed Chairman Warsh,rss,https://www.federalreserve.gov/feeds/s_t_warsh.xml,,atom_entries,central_bank;us;finance,Federal Reserve Chairman Kevin Warsh speeches and testimony,true,false
+feed-fed-jefferson,Fed Vice Chair Jefferson,rss,https://www.federalreserve.gov/feeds/s_t_jefferson.xml,,atom_entries,central_bank;us;finance,Federal Reserve Vice Chair Philip Jefferson speeches and testimony,true,false
+feed-fed-bowman,Fed Vice Chair Bowman,rss,https://www.federalreserve.gov/feeds/m_w_Bowman.xml,,atom_entries,central_bank;us;finance,Federal Reserve Vice Chair for Supervision Michelle Bowman speeches,true,false
+feed-fed-barr,Fed Governor Barr,rss,https://www.federalreserve.gov/feeds/s_t_barr.xml,,atom_entries,central_bank;us;finance,Federal Reserve Governor Michael Barr speeches and testimony,true,false
+feed-fed-cook,Fed Governor Cook,rss,https://www.federalreserve.gov/feeds/s_t_cook.xml,,atom_entries,central_bank;us;finance,Federal Reserve Governor Lisa Cook speeches and testimony,true,false
+feed-fed-powell,Fed Governor Powell,rss,https://www.federalreserve.gov/feeds/s_t_powell.xml,,atom_entries,central_bank;us;finance,Federal Reserve Governor Jerome Powell speeches and testimony,true,false
+feed-fed-waller,Fed Governor Waller,rss,https://www.federalreserve.gov/feeds/s_t_waller.xml,,atom_entries,central_bank;us;finance,Federal Reserve Governor Christopher Waller speeches and testimony,true,false
+feed-fed-credit-liquidity,Fed credit and liquidity programs,rss,https://www.federalreserve.gov/feeds/clp.xml,,atom_entries,central_bank;us;finance,Federal Reserve credit and liquidity programs and balance sheet updates,true,false
+feed-fed-oig,Fed Office of Inspector General,rss,https://oig.federalreserve.gov/feeds/oig.xml,,atom_entries,central_bank;us;regulation,Federal Reserve Office of Inspector General reports,true,false
+feed-fed-regreform,Fed regulatory reform,rss,https://www.federalreserve.gov/feeds/regreform.xml,,atom_entries,central_bank;us;regulation,Federal Reserve regulatory reform updates,true,false
+feed-fed-boardmeetings,Fed board meetings,rss,https://www.federalreserve.gov/feeds/boardmeetings.xml,,atom_entries,central_bank;us;government,Federal Reserve Board meeting announcements,true,false
+feed-fed-sr-letters,Fed supervision and regulation letters,rss,https://www.federalreserve.gov/feeds/bankinginfo-rss.xml,,atom_entries,central_bank;us;regulation,"Federal Reserve supervision, regulation and consumer affairs letters",true,false
+feed-fed-working-papers,Fed working papers,rss,https://www.federalreserve.gov/feeds/working_papers.xml,,atom_entries,central_bank;us;research,All Federal Reserve Board working papers,true,false
+feed-fed-feds,Fed FEDS discussion series,rss,https://www.federalreserve.gov/feeds/feds.xml,,atom_entries,central_bank;us;research,Finance and Economics Discussion Series papers,true,false
+feed-fed-ifdp,Fed international finance discussion papers,rss,https://www.federalreserve.gov/feeds/ifdp.xml,,atom_entries,central_bank;us;research,International Finance Discussion Papers,true,false
+feed-fed-feds-notes,Fed FEDS notes,rss,https://www.federalreserve.gov/feeds/feds_notes.xml,,atom_entries,central_bank;us;research,Short-form Federal Reserve economic research notes,true,false
+feed-fed-fx-rates,Fed foreign exchange rates H10,rss,https://www.federalreserve.gov/feeds/h10.xml,,atom_entries,central_bank;us;finance;forex,Federal Reserve H.10 foreign exchange rate release announcements,true,false
+feed-fed-interest-rates,Fed selected interest rates H15,rss,https://www.federalreserve.gov/feeds/h15.xml,,atom_entries,central_bank;us;finance,Federal Reserve H.15 selected interest rates release announcements,true,false
+feed-fed-bank-assets,Fed commercial bank assets liabilities H8,rss,https://www.federalreserve.gov/feeds/h8.xml,,atom_entries,central_bank;us;finance,Federal Reserve H.8 commercial bank assets and liabilities announcements,true,false
+feed-fed-chargeoff,Fed charge-off and delinquency rates,rss,https://www.federalreserve.gov/feeds/chgdel.xml,,atom_entries,central_bank;us;finance,Federal Reserve charge-off and delinquency rate announcements,true,false
+feed-fed-commercial-paper,Fed commercial paper,rss,https://www.federalreserve.gov/feeds/cp.xml,,atom_entries,central_bank;us;finance,Federal Reserve commercial paper release announcements,true,false
+feed-fed-consumer-credit,Fed consumer credit G19,rss,https://www.federalreserve.gov/feeds/g19.xml,,atom_entries,central_bank;us;economy,Federal Reserve G.19 consumer credit announcements,true,false
+feed-fed-reserve-balances,Fed reserve balances H41,rss,https://www.federalreserve.gov/feeds/h41.xml,,atom_entries,central_bank;us;finance,Federal Reserve H.4.1 factors affecting reserve balances,true,false
+feed-fed-finance-companies,Fed finance companies G20,rss,https://www.federalreserve.gov/feeds/g20.xml,,atom_entries,central_bank;us;finance,Federal Reserve G.20 finance companies announcements,true,false
+feed-fed-obligations-ratio,Fed financial obligations ratios,rss,https://www.federalreserve.gov/feeds/for.xml,,atom_entries,central_bank;us;economy,Federal Reserve financial obligations ratio announcements,true,false
+feed-fed-financial-accounts,Fed financial accounts Z1,rss,https://www.federalreserve.gov/feeds/z1.xml,,atom_entries,central_bank;us;finance,Federal Reserve Z.1 financial accounts of the United States,true,false
+feed-fed-industrial-production,Fed industrial production G17,rss,https://www.federalreserve.gov/feeds/g17.xml,,atom_entries,central_bank;us;economy,Federal Reserve G.17 industrial production and capacity utilization,true,false
+feed-fed-policy-rates,Fed policy rates,rss,https://www.federalreserve.gov/feeds/prates.xml,,atom_entries,central_bank;us;finance,Federal Reserve policy rates announcements,true,false
+feed-fed-scoos,Fed dealer financing terms survey,rss,https://www.federalreserve.gov/feeds/scoos.xml,,atom_entries,central_bank;us;finance,Senior Credit Officer Opinion Survey on dealer financing terms,true,false
+feed-fed-sloos,Fed bank lending practices survey,rss,https://www.federalreserve.gov/feeds/sloos.xml,,atom_entries,central_bank;us;finance,Senior Loan Officer Opinion Survey on bank lending practices,true,false
+feed-fed-business-lending,Fed terms of business lending E2,rss,https://www.federalreserve.gov/feeds/e2.xml,,atom_entries,central_bank;us;finance,Federal Reserve E.2 survey of terms of business lending,true,false
+feed-fed-datadownload,Fed data download announcements,rss,https://www.federalreserve.gov/feeds/datadownload.xml,,atom_entries,central_bank;us;finance,Federal Reserve Data Download Program announcements,true,false
+feed-fedinprint-system,Fed in Print system-wide research,rss,https://fedinprint.org/rss/system.rss,,atom_entries,central_bank;us;research,All Federal Reserve System research publications,true,true
+feed-fedinprint-board,Fed in Print Board of Governors research,rss,https://fedinprint.org/rss/board.rss,,atom_entries,central_bank;us;research,Federal Reserve Board of Governors research publications,true,false
+feed-fedinprint-atlanta,Fed in Print Atlanta Fed research,rss,https://fedinprint.org/rss/atlanta.rss,,atom_entries,central_bank;us;research,Federal Reserve Bank of Atlanta research publications,true,false
+feed-fedinprint-boston,Fed in Print Boston Fed research,rss,https://fedinprint.org/rss/boston.rss,,atom_entries,central_bank;us;research,Federal Reserve Bank of Boston research publications,true,false
+feed-fedinprint-chicago,Fed in Print Chicago Fed research,rss,https://fedinprint.org/rss/chicago.rss,,atom_entries,central_bank;us;research,Federal Reserve Bank of Chicago research publications,true,false
+feed-fedinprint-cleveland,Fed in Print Cleveland Fed research,rss,https://fedinprint.org/rss/cleveland.rss,,atom_entries,central_bank;us;research,Federal Reserve Bank of Cleveland research publications,true,false
+feed-fedinprint-dallas,Fed in Print Dallas Fed research,rss,https://fedinprint.org/rss/dallas.rss,,atom_entries,central_bank;us;research,Federal Reserve Bank of Dallas research publications,true,false
+feed-fedinprint-kansascity,Fed in Print Kansas City Fed research,rss,https://fedinprint.org/rss/kansascity.rss,,atom_entries,central_bank;us;research,Federal Reserve Bank of Kansas City research publications,true,false
+feed-fedinprint-minneapolis,Fed in Print Minneapolis Fed research,rss,https://fedinprint.org/rss/minneapolis.rss,,atom_entries,central_bank;us;research,Federal Reserve Bank of Minneapolis research publications,true,false
+feed-fedinprint-newyork,Fed in Print New York Fed research,rss,https://fedinprint.org/rss/newyork.rss,,atom_entries,central_bank;us;research,Federal Reserve Bank of New York research publications,true,true
+feed-fedinprint-philadelphia,Fed in Print Philadelphia Fed research,rss,https://fedinprint.org/rss/philadelphia.rss,,atom_entries,central_bank;us;research,Federal Reserve Bank of Philadelphia research publications,true,false
+feed-fedinprint-richmond,Fed in Print Richmond Fed research,rss,https://fedinprint.org/rss/richmond.rss,,atom_entries,central_bank;us;research,Federal Reserve Bank of Richmond research publications,true,false
+feed-fedinprint-stlouis,Fed in Print St Louis Fed research,rss,https://fedinprint.org/rss/stlouis.rss,,atom_entries,central_bank;us;research,Federal Reserve Bank of St Louis research publications,true,false
+feed-fedinprint-sanfrancisco,Fed in Print San Francisco Fed research,rss,https://fedinprint.org/rss/sanfrancisco.rss,,atom_entries,central_bank;us;research,Federal Reserve Bank of San Francisco research publications,true,false
+feed-chifed-data-releases,Chicago Fed data releases,rss,https://www.chicagofed.org/forms/rss/DataReleases,,atom_entries,central_bank;us;economy,Federal Reserve Bank of Chicago data releases,true,false
+feed-chifed-news,Chicago Fed news releases,rss,https://www.chicagofed.org/forms/rss/NewsReleases,,atom_entries,central_bank;us;finance,Federal Reserve Bank of Chicago news releases,true,false
+feed-chifed-speeches,Chicago Fed speeches,rss,https://www.chicagofed.org/forms/rss/Speeches,,atom_entries,central_bank;us;finance,Federal Reserve Bank of Chicago speeches,true,false
+feed-chifed-cdps-blog,Chicago Fed community development blog,rss,https://www.chicagofed.org/forms/rss/cdps,,atom_entries,central_bank;us;economy,Federal Reserve Bank of Chicago community development blog,true,false
+feed-chifed-michigan-economy,Chicago Fed Michigan economy blog,rss,https://www.chicagofed.org/forms/rss/michiganeconomy,,atom_entries,central_bank;us;economy,Federal Reserve Bank of Chicago Michigan economy blog,true,false
+feed-chifed-midwest-economy,Chicago Fed Midwest economy blog,rss,https://www.chicagofed.org/forms/rss/midwesteconomy,,atom_entries,central_bank;us;economy,Federal Reserve Bank of Chicago Midwest economy blog,true,false
+feed-chifed-insights,Chicago Fed insights blog,rss,https://www.chicagofed.org/forms/rss/insights,,atom_entries,central_bank;us;economy,Federal Reserve Bank of Chicago Insights blog,true,false
+feed-dallasfed-releases,Dallas Fed releases,rss,https://www.dallasfed.org/rss/releases.xml,,atom_entries,central_bank;us;economy,Federal Reserve Bank of Dallas data and publication releases,true,false
+feed-eia-whatsnew,EIA whats new,rss,https://www.eia.gov/about/new/WNtest3.php,,atom_entries,energy;commodities;government,US Energy Information Administration new product and data release notices,true,true
+feed-bostonfed-news,Boston Fed news,rss,https://www.bostonfed.org/feeds/rss_news.xml,,atom_entries,central_bank;us;finance,Federal Reserve Bank of Boston news,true,false
+feed-bostonfed-research,Boston Fed research,rss,https://www.bostonfed.org/feeds/rss_research.xml,,atom_entries,central_bank;us;research,Federal Reserve Bank of Boston research publications and papers,true,false
+feed-bostonfed-speeches,Boston Fed speeches,rss,https://www.bostonfed.org/feeds/rss_speeches.xml,,atom_entries,central_bank;us;finance,Federal Reserve Bank of Boston speeches,true,false
+feed-sffed-blog,SF Fed blog,rss,https://www.frbsf.org/our-district/about/sf-fed-blog-rss-feed/,,atom_entries,central_bank;us;economy,Federal Reserve Bank of San Francisco blog,true,true
+feed-sffed-fedviews,SF Fed FedViews,rss,https://www.frbsf.org/economic-research/fedviews-rss-feed/,,atom_entries,central_bank;us;economy,Federal Reserve Bank of San Francisco FedViews economic outlook,true,true
+feed-sffed-economic-letter,SF Fed economic letter,rss,https://www.frbsf.org/subscriptions/economic-letter-rss-feed/,,atom_entries,central_bank;us;research,Federal Reserve Bank of San Francisco Economic Letter,true,true
+feed-sffed-research-spotlight,SF Fed research spotlight,rss,https://www.frbsf.org/research-spotlight-rss-feed/,,atom_entries,central_bank;us;research,Federal Reserve Bank of San Francisco research spotlight,true,true
+feed-stlfed-on-the-economy,St Louis Fed on the economy blog,rss,https://www.stlouisfed.org/rss/page%20resources/publications/blog-entries,,atom_entries,central_bank;us;economy,Federal Reserve Bank of St Louis On The Economy blog,true,false
+feed-stlfed-open-vault,St Louis Fed open vault blog,rss,https://www.stlouisfed.org/rss/page%20resources/publications/open-vault-blog,,atom_entries,central_bank;us;economy,Federal Reserve Bank of St Louis Open Vault blog,true,false
+feed-stlfed-page-one,St Louis Fed Page One Economics,rss,https://www.stlouisfed.org/rss/page-resources/publications/page-one-economics,,atom_entries,central_bank;us;economy,Federal Reserve Bank of St Louis Page One Economics essays,true,false
+feed-stlfed-review,St Louis Fed Review journal,rss,https://www.stlouisfed.org/rss/page-resources/publications/review,,atom_entries,central_bank;us;research,Federal Reserve Bank of St Louis Review research journal,true,false
+feed-stlfed-timely-topics,St Louis Fed Timely Topics,rss,https://www.stlouisfed.org/rss/page%20resources/podcasts/timely-topics,,atom_entries,central_bank;us;economy,Federal Reserve Bank of St Louis Timely Topics podcast,true,false
+feed-stlfed-fraser-news,St Louis Fed FRASER new content,rss,https://fraser.stlouisfed.org/news,,atom_entries,central_bank;us;history,New and expanded content in the FRASER financial history digital library,true,false
+feed-atlfed-headlines,Atlanta Fed headlines,rss,https://www.atlantafed.org/rss/headlines,,atom_entries,central_bank;us;finance,Federal Reserve Bank of Atlanta headlines,true,false
+feed-atlfed-press,Atlanta Fed press releases,rss,https://www.atlantafed.org/rss/pressindex,,atom_entries,central_bank;us;finance,Federal Reserve Bank of Atlanta press releases,true,false
+feed-atlfed-publications,Atlanta Fed publications,rss,https://www.atlantafed.org/rss/pubs,,atom_entries,central_bank;us;research,Federal Reserve Bank of Atlanta publications,true,false
+feed-atlfed-partners-update,Atlanta Fed partners update,rss,https://www.atlantafed.org/rss/partnersupdate,,atom_entries,central_bank;us;economy,Federal Reserve Bank of Atlanta Partners Update newsletter,true,false
+feed-atlfed-working-papers,Atlanta Fed working papers,rss,https://www.atlantafed.org/rss/wps,,atom_entries,central_bank;us;research,Federal Reserve Bank of Atlanta working papers,true,false
+feed-atlfed-speeches,Atlanta Fed speeches,rss,https://www.atlantafed.org/rss/speechindex,,atom_entries,central_bank;us;finance,Federal Reserve Bank of Atlanta speeches,true,false
+feed-atlfed-cre-index,Atlanta Fed commercial real estate index,rss,https://www.atlantafed.org/rss/CommercialRealEstateMarketIndex,,atom_entries,central_bank;us;economy,Atlanta Fed Commercial Real Estate Momentum Index,true,false
+feed-atlfed-gdpnow,Atlanta Fed GDPNow,rss,https://www.atlantafed.org/rss/GDPNow,,atom_entries,central_bank;us;economy,Atlanta Fed GDPNow real-time GDP growth estimate,true,true
+feed-atlfed-home-affordability,Atlanta Fed home ownership affordability,rss,https://www.atlantafed.org/rss/HomeOwnershipAffordabilityMonitor,,atom_entries,central_bank;us;economy,Atlanta Fed Home Ownership Affordability Monitor,true,false
+feed-atlfed-inflation-project,Atlanta Fed inflation project,rss,https://www.atlantafed.org/rss/InflationProject,,atom_entries,central_bank;us;economy,Atlanta Fed Inflation Project data,true,false
+feed-atlfed-business-inflation,Atlanta Fed business inflation expectations,rss,https://www.atlantafed.org/rss/BusinessInflationExpectations,,atom_entries,central_bank;us;economy,Atlanta Fed Business Inflation Expectations survey,true,false
+feed-atlfed-sticky-cpi,Atlanta Fed sticky-price CPI,rss,https://www.atlantafed.org/rss/StickyPriceCPI,,atom_entries,central_bank;us;economy,Atlanta Fed Sticky-Price CPI inflation measure,true,false
+feed-atlfed-labor-first-look,Atlanta Fed labor report first look,rss,https://www.atlantafed.org/rss/LaborReportFirstLook,,atom_entries,central_bank;us;economy,Atlanta Fed Labor Report First Look analysis,true,false
+feed-atlfed-market-probability,Atlanta Fed market probability tracker,rss,https://www.atlantafed.org/rss/MarketProbabilityTracker,,atom_entries,central_bank;us;finance,Atlanta Fed Market Probability Tracker for Fed rate decisions,true,false
+feed-atlfed-business-uncertainty,Atlanta Fed survey of business uncertainty,rss,https://www.atlantafed.org/rss/SurveyOfBusinessUncertainty,,atom_entries,central_bank;us;economy,Atlanta Fed Survey of Business Uncertainty,true,false
+feed-atlfed-wage-growth,Atlanta Fed wage growth tracker,rss,https://www.atlantafed.org/rss/WageGrowthTracker,,atom_entries,central_bank;us;economy,Atlanta Fed Wage Growth Tracker,true,false
+feed-atlfed-macroblog,Atlanta Fed macroblog,rss,https://www.atlantafed.org/rss/macroblog,,atom_entries,central_bank;us;economy,Atlanta Fed Macroblog economic commentary,true,false
+feed-atlfed-take-on-payments,Atlanta Fed take on payments,rss,https://www.atlantafed.org/rss/TakeOnPayments,,atom_entries,central_bank;us;finance,Atlanta Fed Take On Payments blog,true,false
+feed-kcfed-economic-bulletin,Kansas City Fed Economic Bulletin,rss,https://rss.app/feeds/7ZusMFl37gRokC2d.xml,,atom_entries,central_bank;us;research,Federal Reserve Bank of Kansas City Economic Bulletin,true,false
+feed-kcfed-economic-review,Kansas City Fed Economic Review,rss,https://rss.app/feeds/Ba6q13BLY7zxYNVx.xml,,atom_entries,central_bank;us;research,Federal Reserve Bank of Kansas City Economic Review journal,true,false
